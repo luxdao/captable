@@ -2,6 +2,8 @@
 
 # Lux Cap Table
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/captable&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/captable&ref=main&action=edit)
+
 Domain library for cap table management, securities lifecycle, and compliance -- 26 packages, zero database opinion.
 
 ```
