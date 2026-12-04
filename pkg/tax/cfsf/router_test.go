@@ -3,7 +3,7 @@ package cfsf
 import (
 	"testing"
 
-	"github.com/luxfi/captable/pkg/tax/iris"
+	"lux.network/captable/pkg/tax/iris"
 )
 
 func TestRouteToStates_CFSFParticipants(t *testing.T) {

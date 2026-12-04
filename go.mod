@@ -1,3 +1,3 @@
-module github.com/luxfi/captable
+module lux.network/captable
 
 go 1.27.1

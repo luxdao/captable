@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/captable/pkg/tax/fire"
-	"github.com/luxfi/captable/pkg/tax/iris"
+	"lux.network/captable/pkg/tax/fire"
+	"lux.network/captable/pkg/tax/iris"
 )
 
 // --- stubs ---

@@ -2,17 +2,17 @@
 
 # Lux Cap Table
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/captable&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/captable&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/captable&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/captable&ref=main&action=edit)
 
 Domain library for cap table management, securities lifecycle, and compliance -- 26 packages, zero database opinion.
 
 ```
-go get github.com/luxfi/captable
+go get lux.network/captable
 ```
 
 ## Architecture
 
-`luxfi/captable` models the complete private securities lifecycle as interface-driven Go packages. No ORM, no database driver, no framework. Consumers implement repository interfaces and compose services.
+`lux.network/captable` models the complete private securities lifecycle as interface-driven Go packages. No ORM, no database driver, no framework. Consumers implement repository interfaces and compose services.
 
 ### Packages
 
@@ -89,10 +89,10 @@ Authorization → Issuance → Vesting → Exercise/Conversion → Transfer → 
 
 ```go
 import (
-    "github.com/luxfi/captable/pkg/captable"
-    "github.com/luxfi/captable/pkg/securities"
-    "github.com/luxfi/captable/pkg/safe"
-    "github.com/luxfi/captable/pkg/compliance"
+    "lux.network/captable/pkg/captable"
+    "lux.network/captable/pkg/securities"
+    "lux.network/captable/pkg/safe"
+    "lux.network/captable/pkg/compliance"
 )
 
 // Implement repository interfaces with your database.
@@ -131,8 +131,8 @@ go test ./...
 
 ## Papers
 
-- [Lux Threshold MPC](https://github.com/luxfi/papers/blob/main/lux-threshold-mpc.pdf) -- on-chain ledger signing
-- [Lux FHE MPC Hybrid](https://github.com/luxfi/papers/blob/main/lux-fhe-mpc-hybrid.pdf) -- encrypted computation over securities data
+- [Lux Threshold MPC](https://github.com/luxdao/papers/blob/main/lux-threshold-mpc.pdf) -- on-chain ledger signing
+- [Lux FHE MPC Hybrid](https://github.com/luxdao/papers/blob/main/lux-fhe-mpc-hybrid.pdf) -- encrypted computation over securities data
 
 ## License
 

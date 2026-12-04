@@ -17,7 +17,7 @@
 package cfsf
 
 import (
-	"github.com/luxfi/captable/pkg/tax/iris"
+	"lux.network/captable/pkg/tax/iris"
 )
 
 // State is a USPS two-letter state code (plus "DC" and US territory

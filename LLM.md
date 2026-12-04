@@ -1,7 +1,7 @@
 # Lux Cap Table
 
 ## Overview
-Go module: `github.com/luxfi/captable`
+Go module: `lux.network/captable`
 
 Core Transfer Agent (TA) engine. Reusable library -- no database, no HTTP, no framework.
 Consumers (e.g., `a downstream transfer-agent service`) import this and provide their own Repository implementations.
@@ -76,9 +76,9 @@ No database dependency. No external dependencies. Standard library only.
 ## How ta/ imports this
 ```go
 // In a downstream consumer's go.mod:
-require github.com/luxfi/captable v1.0.0
+require lux.network/captable v1.0.0
 
 // In ta code:
-import "github.com/luxfi/captable/pkg/captable"
+import "lux.network/captable/pkg/captable"
 svc := captable.NewService(postgresRepo)
 ```

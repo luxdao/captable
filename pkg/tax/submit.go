@@ -12,9 +12,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/captable/pkg/tax/fire"
-	"github.com/luxfi/captable/pkg/tax/iris"
-	"github.com/luxfi/captable/pkg/tax/tcc"
+	"lux.network/captable/pkg/tax/fire"
+	"lux.network/captable/pkg/tax/iris"
+	"lux.network/captable/pkg/tax/tcc"
 )
 
 // IRISClient is the minimal interface SubmitForm needs from the IRIS
